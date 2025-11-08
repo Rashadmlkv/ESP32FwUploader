@@ -11,6 +11,9 @@
   #include <FS.h>
   #include <LittleFS.h>
 #define ESP32FW_WEBSERVER ESP8266WebServer
+#define MYOTA_MODE_FILESYSTEM ESP32FW_MODE_FILESYSTEM
+#define errorString getErrorString
+#define abort end
   extern "C" uint32_t _FS_start;
   extern "C" uint32_t _FS_end;
 #elif defined(ESP32)
